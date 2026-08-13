@@ -1,0 +1,17 @@
+Item,Valor
+Nº de municípios,295
+Nº de colunas originais,26
+Nomes de municípios corrigidos (encoding 'nd'->'00'),14
+Valores com vírgula decimal corrigidos,5
+Valores tratados como ausentes: ifdm,4
+Valores tratados como ausentes: ifdm_emprego_renda,4
+Valores tratados como ausentes: ifdm_educacao,2
+Valores tratados como ausentes: ifdm_saude,2
+Valores tratados como ausentes: idhm,2
+Valores tratados como ausentes: idh_renda,2
+Valores tratados como ausentes: idh_longevidade,2
+Valores tratados como ausentes: idh_educacao,2
+Valores tratados como ausentes: ideb_iniciais,14
+Valores tratados como ausentes: ideb_finais,36
+Valores tratados como ausentes: ideb_medio_ens,109
+Valores tratados como ausentes: ideb_medio,2
