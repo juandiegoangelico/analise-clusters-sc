@@ -1,6 +1,6 @@
 # Análise de Clusters — Municípios de Santa Catarina
 
-Estudo de caso de **Análise de Clusters (K-Means)** aplicado a indicadores socioeconômicos dos 295 municípios de Santa Catarina, desenvolvido como exercício acadêmico do PPGTG/UFSC (Programa de Pós-Graduação em Engenharia de Transportes e Gestão Territorial).
+Estudo de caso de **Análise de Clusters (K-Means)** aplicado a indicadores socioeconômicos dos 295 municípios de Santa Catarina, desenvolvido como exercício acadêmico.
 
 > Este trabalho é uma adaptação expressamente autorizada do estudo de caso original, que propunha a aplicação da técnica sobre o dataset [Wholesale Customers](https://archive.ics.uci.edu/dataset/292/wholesale+customers) (UCI Machine Learning Repository). A adaptação de escopo — de clientes de um distribuidor atacadista para municípios catarinenses — está documentada na Seção 1.1 do relatório.
 
